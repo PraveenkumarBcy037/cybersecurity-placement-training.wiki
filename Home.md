@@ -11,7 +11,7 @@ Wireshark:
      * It capture the network traffic
      First step : open the kali linux
      second step: change root directory open the wire shark
-     third step : next open the website of Testfire.com , In that Altrolo login
+     third step : next open the website of Testfire.com , In that AltoroMutual login, in that first just login the username,password
 
      * It will do man-in-the-middle-attack
 Packet Mointor : Time,Source,Destination,Protocol,Length,Info
